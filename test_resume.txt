@@ -1,0 +1,9 @@
+John Doe - Software Engineer
+Email: john.doe@example.com
+Phone: 555-1234
+LinkedIn: https://linkedin.com/in/johndoe
+
+Experience:
+- 5+ years in software development
+- Expert in React, Node.js, Python
+- Led multiple successful projects
